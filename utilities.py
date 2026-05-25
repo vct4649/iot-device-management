@@ -32,6 +32,16 @@ DEFAULT_COMMANDS = [
         },
     },
     {
+        "name": "Handshake",
+        "payload": {
+            "action": "handshake",
+            "clientId": "tkinter-client-001",
+            "timestamp": "2026-03-27T12:00:00Z",
+            "token": "",
+            "capabilities": ["ping", "echo", "subscribe"],
+        },
+    },
+    {
         "name": "HTTP POST sample",
         "payload": {
             "method": "POST",
